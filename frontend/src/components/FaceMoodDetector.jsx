@@ -63,7 +63,7 @@ const FaceMoodDetector = ({ setSongs, setIsLoading }) => {
     console.log("Detected mood:👉", currentMood);
     setIsLoading(true); // ✅ loader ON
     try {
-      const response = await axios.get(`http://localhost:3000/songs?mood=${currentMood}`);
+      const response = await axios.get(`https://moody-player-w98t.onrender.com/songs?mood=${currentMood}`);
       setSongs(response.data);
       console.log("Songs fetched successfully:", response.data);
     } catch (error) {
